@@ -1,0 +1,9 @@
+# Office 临时锁文件
+~$*
+*.tmp
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
+# Node 依赖
+node_modules/
